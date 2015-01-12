@@ -1,0 +1,1 @@
+Project Charlie is a collaborative effort to create a printable board game, aiming to raise funds in the future to create a boxed set, and later a mobile app where people can play online and interact.

@@ -1,3 +1,3 @@
 ## Index of Pages
 
-What is Charlie?
+[[What is Charlie?]]

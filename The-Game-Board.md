@@ -3,7 +3,8 @@ The board will consist of several adjacent hexagonal tiles. Each player will sta
 
 **Tiles**
 
-Every tile can hold one piece at a time, and is used as unit of measure of every action regarding reach and movement.
+Tiles are the unit of measure for every action regarding reach and movement.
+Every tile can hold one piece at a time.
 
 **Special Tiles**
 
